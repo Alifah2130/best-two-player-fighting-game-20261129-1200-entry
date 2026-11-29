@@ -1,5 +1,7 @@
 # Ember Clash — a two-player 3D fighting game
 
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Built with Three.js](https://img.shields.io/badge/Three.js-3D-black)](https://threejs.org/)
+
 Two original fighters, one keyboard, one ember-lit arena. Best of three
 rounds, 60-second timer, health and meter bars, blocking, and distinct
 moves with different reach and recovery.
